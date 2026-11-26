@@ -59,9 +59,9 @@ const RPTZHandler: Handler = {
 				}
 
 				let url = VAPIXManager.URLBuilder(camera.host, "com/ptz", {
-					...(rptz.pan !== undefined && { pan: rptz.pan }),
-					...(rptz.tilt !== undefined && { tilt: rptz.tilt }),
-					...(rptz.zoom !== undefined && { zoom: rptz.zoom }),
+					...(rptz.pan !== undefined && { rpan: rptz.pan }),
+					...(rptz.tilt !== undefined && { rtilt: rptz.tilt }),
+					...(rptz.zoom !== undefined && { rzoom: rptz.zoom }),
 				});
 
 				let response;

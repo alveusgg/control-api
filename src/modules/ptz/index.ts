@@ -83,7 +83,7 @@ const PTZModule: Module = {
 		RegisterRoute(
 			PTZModule,
 			"POST",
-			"rptz",
+			"/rptz",
 			CapabilitiesMiddleware("PTZ"),
 			...serveHandler(RPTZHandler),
 		);
